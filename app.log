@@ -1,0 +1,53 @@
+2025-09-15 21:56:37 - Starting Session12Application using Java 17.0.15 with PID 9896 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 21:56:37 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:02:20 - Starting Session12Application using Java 17.0.15 with PID 27040 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:02:20 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:02:35 - Starting Session12Application using Java 17.0.15 with PID 25228 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:02:35 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:04:20 - Starting Session12Application using Java 17.0.15 with PID 21984 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:04:20 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:04:24 - Started Session12Application in 3.873 seconds (process running for 4.436)
+2025-09-15 22:04:39 - Full authentication is required to access this resource
+2025-09-15 22:05:56 - Starting Session12Application using Java 17.0.15 with PID 27420 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:05:56 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:06:00 - Started Session12Application in 3.739 seconds (process running for 4.565)
+2025-09-15 22:07:47 - Login failed: Username or password is incorrect
+2025-09-15 22:08:31 - Login failed: Username or password is incorrect
+2025-09-15 22:11:28 - Starting Session12Application using Java 17.0.15 with PID 9628 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:11:28 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:11:31 - Started Session12Application in 3.842 seconds (process running for 4.363)
+2025-09-15 22:13:29 - Starting Session12Application using Java 17.0.15 with PID 12460 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:13:29 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:13:33 - Started Session12Application in 4.023 seconds (process running for 4.655)
+2025-09-15 22:13:35 - Login failed: Username or password is incorrect
+2025-09-15 22:14:26 - Starting Session12Application using Java 17.0.15 with PID 23208 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:14:26 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:14:29 - Started Session12Application in 3.552 seconds (process running for 4.284)
+2025-09-15 22:15:09 - Full authentication is required to access this resource
+2025-09-15 22:16:55 - Failed -> Malformed token Message Malformed JWT JSON: �쉅����!L��ȉ
+2025-09-15 22:16:55 - Full authentication is required to access this resource
+2025-09-15 22:17:09 - Failed -> Malformed token Message Malformed JWT JSON: �쉅����!L��ȉ
+2025-09-15 22:17:09 - Full authentication is required to access this resource
+2025-09-15 22:17:41 - Failed -> Malformed token Message Malformed JWT JSON: �쉅����!L��ȉ
+2025-09-15 22:18:24 - Login failed: Username or password is incorrect
+2025-09-15 22:22:27 - Starting Session12Application using Java 17.0.15 with PID 23208 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:22:27 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:22:27 - Started Session12Application in 0.607 seconds (process running for 482.093)
+2025-09-15 22:22:52 - Starting Session12Application using Java 17.0.15 with PID 23208 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:22:52 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:22:52 - Started Session12Application in 0.516 seconds (process running for 506.991)
+2025-09-15 22:23:09 - Starting Session12Application using Java 17.0.15 with PID 23208 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:23:09 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:23:09 - Started Session12Application in 0.514 seconds (process running for 524.363)
+2025-09-15 22:23:28 - Starting Session12Application using Java 17.0.15 with PID 23208 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:23:28 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:23:29 - Started Session12Application in 0.458 seconds (process running for 543.678)
+2025-09-15 22:23:44 - Starting Session12Application using Java 17.0.15 with PID 23208 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:23:44 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:23:44 - Started Session12Application in 0.44 seconds (process running for 559.355)
+2025-09-15 22:26:17 - Starting Session12Application using Java 17.0.15 with PID 23208 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:26:17 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:26:18 - Started Session12Application in 0.474 seconds (process running for 712.519)
+2025-09-15 22:40:18 - Starting Session12Application using Java 17.0.15 with PID 23208 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-15 22:40:18 - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 22:40:18 - Started Session12Application in 0.521 seconds (process running for 1552.999)
