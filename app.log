@@ -56,3 +56,86 @@
 2025-09-16 07:34:58 - Started Session12Application in 4.681 seconds (process running for 5.242)
 2025-09-16 07:38:45 - Full authentication is required to access this resource
 2025-09-16 07:39:19 - Full authentication is required to access this resource
+2025-09-16 07:47:20 - Starting Session12Application using Java 17.0.15 with PID 26128 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-16 07:47:20 - No active profile set, falling back to 1 default profile: "default"
+2025-09-16 07:47:24 - Started Session12Application in 3.628 seconds (process running for 4.162)
+2025-09-16 07:47:29 - Starting Session12Application using Java 17.0.15 with PID 16456 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-16 07:47:29 - No active profile set, falling back to 1 default profile: "default"
+2025-09-16 07:47:32 - Started Session12Application in 3.619 seconds (process running for 4.145)
+2025-09-17 07:38:58 - Starting Session12Application using Java 17.0.15 with PID 17996 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-17 07:38:58 - No active profile set, falling back to 1 default profile: "default"
+2025-09-17 07:39:04 - Started Session12Application in 7.027 seconds (process running for 7.759)
+2025-09-17 08:15:57 - Failed -> Expired token Message JWT expired at 2025-09-16T13:17:42Z. Current time: 2025-09-16T23:15:57Z, a difference of 35895580 milliseconds.  Allowed clock skew: 0 milliseconds.
+2025-09-17 08:15:57 - Full authentication is required to access this resource
+2025-09-17 08:16:21 - Failed -> Expired token Message JWT expired at 2025-09-16T13:17:42Z. Current time: 2025-09-16T23:16:21Z, a difference of 35919276 milliseconds.  Allowed clock skew: 0 milliseconds.
+2025-09-17 08:16:21 - Full authentication is required to access this resource
+2025-09-17 08:18:15 - Failed -> Expired token Message JWT expired at 2025-09-16T13:17:42Z. Current time: 2025-09-16T23:18:15Z, a difference of 36033461 milliseconds.  Allowed clock skew: 0 milliseconds.
+2025-09-17 08:18:15 - Full authentication is required to access this resource
+2025-09-17 08:18:22 - Failed -> Expired token Message JWT expired at 2025-09-16T13:17:42Z. Current time: 2025-09-16T23:18:22Z, a difference of 36040671 milliseconds.  Allowed clock skew: 0 milliseconds.
+2025-09-17 08:18:22 - Full authentication is required to access this resource
+2025-09-17 08:18:26 - Failed -> Expired token Message JWT expired at 2025-09-16T13:17:42Z. Current time: 2025-09-16T23:18:26Z, a difference of 36044158 milliseconds.  Allowed clock skew: 0 milliseconds.
+2025-09-17 08:18:26 - Full authentication is required to access this resource
+2025-09-17 08:18:29 - Failed -> Expired token Message JWT expired at 2025-09-16T13:17:42Z. Current time: 2025-09-16T23:18:29Z, a difference of 36047742 milliseconds.  Allowed clock skew: 0 milliseconds.
+2025-09-17 08:18:29 - Full authentication is required to access this resource
+2025-09-17 08:18:36 - Full authentication is required to access this resource
+2025-09-17 08:18:41 - Full authentication is required to access this resource
+2025-09-17 08:19:18 - Full authentication is required to access this resource
+2025-09-17 08:19:20 - Full authentication is required to access this resource
+2025-09-17 22:40:14 - Starting Session12Application using Java 17.0.15 with PID 17996 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-17 22:40:14 - No active profile set, falling back to 1 default profile: "default"
+2025-09-17 22:40:16 - Started Session12Application in 2.009 seconds (process running for 54079.261)
+2025-09-17 22:40:58 - Starting Session12Application using Java 17.0.15 with PID 17996 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-17 22:40:58 - No active profile set, falling back to 1 default profile: "default"
+2025-09-17 22:40:59 - Started Session12Application in 0.54 seconds (process running for 54122.29)
+2025-09-17 22:41:51 - Starting Session12Application using Java 17.0.15 with PID 17996 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-17 22:41:51 - No active profile set, falling back to 1 default profile: "default"
+2025-09-17 22:41:52 - Started Session12Application in 0.579 seconds (process running for 54175.567)
+2025-09-17 22:41:53 - Starting Session12Application using Java 17.0.15 with PID 17996 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-17 22:41:53 - No active profile set, falling back to 1 default profile: "default"
+2025-09-17 22:41:54 - Started Session12Application in 0.514 seconds (process running for 54177.597)
+2025-09-17 22:42:14 - Starting Session12Application using Java 17.0.15 with PID 17996 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-17 22:42:14 - No active profile set, falling back to 1 default profile: "default"
+2025-09-17 22:42:14 - Started Session12Application in 0.518 seconds (process running for 54198.076)
+2025-09-17 22:42:21 - Starting Session12Application using Java 17.0.15 with PID 17996 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-17 22:42:21 - No active profile set, falling back to 1 default profile: "default"
+2025-09-17 22:42:22 - Started Session12Application in 0.482 seconds (process running for 54205.608)
+2025-09-17 22:44:47 - Starting Session12Application using Java 17.0.15 with PID 17996 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-17 22:44:47 - No active profile set, falling back to 1 default profile: "default"
+2025-09-17 22:44:48 - Started Session12Application in 0.588 seconds (process running for 54351.236)
+2025-09-17 22:57:18 - Starting Session12Application using Java 17.0.15 with PID 17996 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-17 22:57:18 - No active profile set, falling back to 1 default profile: "default"
+2025-09-17 22:57:19 - Started Session12Application in 0.694 seconds (process running for 55102.376)
+2025-09-17 23:35:10 - Starting Session12Application using Java 17.0.15 with PID 17996 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-17 23:35:10 - No active profile set, falling back to 1 default profile: "default"
+2025-09-17 23:35:10 - Started Session12Application in 0.727 seconds (process running for 57374.127)
+2025-09-20 11:04:43 - Starting Session12Application using Java 17.0.15 with PID 14572 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-20 11:04:43 - No active profile set, falling back to 1 default profile: "default"
+2025-09-20 11:04:56 - Started Session12Application in 13.339 seconds (process running for 14.3)
+2025-09-20 11:05:10 - Starting Session12Application using Java 17.0.15 with PID 14572 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-20 11:05:10 - No active profile set, falling back to 1 default profile: "default"
+2025-09-20 11:05:11 - Started Session12Application in 1.185 seconds (process running for 29.846)
+2025-09-20 11:10:33 - Starting Session12Application using Java 17.0.15 with PID 14572 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-20 11:10:33 - No active profile set, falling back to 1 default profile: "default"
+2025-09-20 11:10:35 - Started Session12Application in 1.484 seconds (process running for 353.501)
+2025-09-20 11:10:36 - Starting Session12Application using Java 17.0.15 with PID 14572 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-20 11:10:36 - No active profile set, falling back to 1 default profile: "default"
+2025-09-20 11:10:37 - Started Session12Application in 0.885 seconds (process running for 356.028)
+2025-09-20 11:11:27 - Starting Session12Application using Java 17.0.15 with PID 24476 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-20 11:11:27 - No active profile set, falling back to 1 default profile: "default"
+2025-09-20 11:11:33 - Started Session12Application in 7.068 seconds (process running for 7.917)
+2025-09-20 11:12:06 - Failed -> Expired token Message JWT expired at 2025-09-17T23:19:38Z. Current time: 2025-09-20T02:12:06Z, a difference of 183148212 milliseconds.  Allowed clock skew: 0 milliseconds.
+2025-09-20 11:12:06 - Full authentication is required to access this resource
+2025-09-20 11:15:19 - Starting Session12Application using Java 17.0.15 with PID 1820 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-20 11:15:19 - No active profile set, falling back to 1 default profile: "default"
+2025-09-20 11:15:25 - Started Session12Application in 6.319 seconds (process running for 7.164)
+2025-09-20 11:19:06 - Starting Session12Application using Java 17.0.15 with PID 12952 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-20 11:19:06 - No active profile set, falling back to 1 default profile: "default"
+2025-09-20 11:19:15 - Started Session12Application in 9.622 seconds (process running for 10.437)
+2025-09-20 11:19:20 - Full authentication is required to access this resource
+2025-09-20 11:20:03 - Login failed: Username or password is incorrect
+2025-09-20 11:21:20 - Full authentication is required to access this resource
+2025-09-20 11:45:03 - Full authentication is required to access this resource
+2025-09-20 11:45:58 - could not execute statement [You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'Order (orderDate,account_id,totalAmount) values ('2025-09-20 11:45:57.942684',1,' at line 1] [insert into Order (orderDate,account_id,totalAmount) values (?,?,?)]; SQL [insert into Order (orderDate,account_id,totalAmount) values (?,?,?)]
+2025-09-20 11:47:13 - Starting Session12Application using Java 17.0.15 with PID 24548 (C:\Users\Owner\MD04_Spring_Boot\session12\build\classes\java\main started by Owner in C:\Users\Owner\MD04_Spring_Boot\session12)
+2025-09-20 11:47:13 - No active profile set, falling back to 1 default profile: "default"
+2025-09-20 11:47:21 - Started Session12Application in 7.899 seconds (process running for 8.63)
